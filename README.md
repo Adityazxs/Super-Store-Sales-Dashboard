@@ -49,7 +49,3 @@ to deliver valuable insights and a **15-day Sales Forecast**.
 3. Open the file in Power BI Desktop
 4. Explore the interactive dashboard!
 
----
-
-## 📬 Connect
-Feel free to ⭐ this repo if you found it helpful!
